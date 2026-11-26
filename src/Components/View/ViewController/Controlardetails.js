@@ -5463,6 +5463,19 @@ export default function Controlardetails() {
                                     </>
                                   )}
                                 </p>
+                                {/* saved here or in the app, not yet reported back by the motor */}
+                                {tank?.limit_pending === 1 &&
+                                  !(edittank && index === deviceindex) && (
+                                    <p
+                                      style={{
+                                        color: "#E5484D",
+                                        fontSize: 12,
+                                        marginBottom: 4
+                                      }}
+                                    >
+                                      Motor not updated yet
+                                    </p>
+                                  )}
                                 <p>
                                   <span className="tank-header">
                                     Tank Height -
